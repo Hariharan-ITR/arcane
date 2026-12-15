@@ -9,3 +9,4 @@ Small scheduled triggers for optimal Claude session setup. Each run does one tin
 - `LOG.md` — one line per run
 - `templates/` — starting files
 - `slms/<slug>/` — results, one folder per model
+- `research/` — new-SLM scans when the queue runs dry
